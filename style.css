@@ -1,0 +1,342 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+#firstslide{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+}
+
+#nav{
+    height: 8%;
+    width: 100%;
+    background-color: #1D1D1F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 200;
+}
+
+#content{
+    height: 20%;
+    width: 100%;
+    background-color: black;
+    
+}
+
+#content h1{
+    font-size: 70px;
+    color: white;
+    font-weight: 700;
+    text-align: center;
+    padding-top: 40px;
+}
+#content h5{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 10px;
+    font-size: 40px;
+    color: white;
+    font-weight: 100;
+    text-align: center;
+}
+
+#button{
+    height: 10%;
+    width: 100%;
+    background-color:black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding-top: 20px;
+
+}
+
+#firstbutton{
+    color: white;
+    font-size: 15px;
+    height: 80%;
+    width: 8%;
+    border-radius: 40px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+}
+#secondbutton{
+    color: white;
+    font-size: 15px;
+    height: 80%;
+    width: 5%;
+    border-radius: 40px;
+    border: 1px solid blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+}
+
+#videocontainer{
+    height: 62%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+
+}
+
+#video{
+    height: 90%;
+    width: 55%;
+    background-color:black;
+    object-fit: cover;
+
+}
+
+#firstvid{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    
+    
+}
+
+#secondslide{
+    height: 150vh;
+    width: 100%;
+    background-color:black;
+    padding: 10% 0% 10% 0%;
+}
+
+#design{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    
+}
+
+#Design{
+    width: 100%;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color: #ff791b;
+    font-size: 25px;
+    text-align: center;
+    font-weight: 600;
+    padding: 60px 0px 0px 0px;
+}
+
+#pone{
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color:white;
+    font-size: 75px;
+    text-align: center;
+    font-weight: 600;
+    padding-top: 15px ;
+    line-height: 80px;
+    
+}
+#ptwo{
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color:#86868b;
+    font-size: 18px;
+    text-align: center;
+    font-weight: 600;
+    padding-top: 35px ;
+    line-height: 28px;
+    
+}
+
+#designvid-video{
+    height: 60%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#designvid{
+    height: 80%;
+    width: 100%;
+    border-radius: 30px;
+    
+}
+
+#thirdslide{
+    height: 100vh;
+    width: 100vw;
+    background-color:black;
+}
+
+#p-camp{
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color:white;
+    font-size: 75px;
+    text-align: center;
+    font-weight: 600;
+    padding-top: 15px ;
+    line-height: 80px;
+
+}
+
+#caminfo{
+    height: 80%;
+    width: 100%;
+    background-color: black;
+    padding-top: 15px;
+    display: flex;
+    align-items: center;
+}
+
+#Cameras{
+    width: 100%;
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color: #ff791b;
+    font-size: 25px;
+    text-align: center;
+    font-weight: 600;
+    padding: 50px 0px 0px 0px;
+}
+#camvid{
+    height: 90%;
+    width: 60%;
+    background-color:black;
+    object-fit: cover;
+    border-radius:0 50px 50px 0;
+}
+
+
+#para-cam-info{
+    height: 80%;
+    width: 30%;
+    background-color: black;
+    padding-left: 120px;
+    align-content: space-evenly;
+}
+
+#Up-to{
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color:#86868b;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 30px;
+
+}
+
+#eight-x{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ff791b;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+#optical-quality-zoom{
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color:#86868b;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 30px;
+    padding-bottom: 40px;
+}
+
+#All{
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color:#86868b;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 30px;
+    padding-top: 40px;
+}
+
+#main-mp{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ff791b;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+#rear-cameras{
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color:#86868b;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 30px;
+}
+
+#fourthslide{
+    height: 150vh;
+    width: 100vw;
+    background-color: black;
+
+}
+
+#cam-discrption{
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color:#86868b;
+    font-size: 18px;
+    text-align: center;
+    font-weight: 600;
+    padding-top: 160px ;
+    line-height: 28px;
+    letter-spacing:1q;
+}
+#cam-discrption span{
+    color: white;
+    font-weight: 500;
+}
+
+#camplayout-info{
+    font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    color:#86868b;
+    font-size: 18px;
+    text-align: center;
+    font-weight: 600;
+    padding-top: 20px ;
+    line-height: 28px;
+    letter-spacing:1q;
+}
+
+#camplayout-info span{
+    color: white;
+    font-weight: 500;
+}
+
+#partion-line{
+    padding-top: 60px;
+    color:#212124;
+    text-align: center;
+}
+
+#cam-assemble-vid{
+
+    height: 50%;
+    width: 100vw;
+    background-color: black;
+    object-fit: cover;
+    padding-top: 150px;
+
+}
